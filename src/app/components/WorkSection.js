@@ -22,24 +22,24 @@ const categories = [
       {
         title: "Weekly Payroll Spreadsheet",
         description: "Employee hours, overtime and payroll calculations.",
-        image: "/Data4.png",
+        image: "/data4.png",
       },
       {
         title: "Employee Test Results Tracker",
         description: "Assessment records, percentages and performance indicators.",
-        image: "/Data5.png",
+        image: "/data5.png",
       },
     ],
   },
   {
     title: "Research & Lead Generation",
     description: "Online research, prospecting and organised lead lists.",
-    cover: "/sampleImage2.jpg",
+    cover: "/sampleimage2.jpg",
     projects: [
       {
         title: "Business Lead Research",
         description: "Business research and organised prospect information.",
-        image: "/sampleImage2.jpg",
+        image: "/sampleimage2.jpg",
       },
     ],
   },
@@ -56,7 +56,7 @@ const categories = [
       {
         title: "Ife Journal of Politics",
         description: "An academic journal website with article publishing features.",
-        image: "/websample1.png",
+        image: "/ifj.png",
         link: "https://ifejournalofpolitics.com",
       },
       {

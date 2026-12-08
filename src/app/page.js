@@ -115,7 +115,7 @@ export default function Home() {
           <div className="absolute -right-3 -top-3 h-full w-full rounded-[2rem] border border-[#DCC8BC]" />
           <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] bg-[#F0E4DC]">
             <Image
-              src="/ridwat.jpg"
+              src="/Ridwat.jpg"
               alt="Salaam Ridwat"
               fill
               priority
